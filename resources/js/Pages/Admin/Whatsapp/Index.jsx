@@ -79,7 +79,7 @@ export default function Index({ auth, serverUrl }) {
                                                                 </svg>
                                                             </div>
                                                             <p className="text-sm font-bold text-zinc-900">Server Offline</p>
-                                                            <p className="text-xs text-zinc-500 mt-1">Sila pastikan `node whatsapp-server.js` sedang berjalan di cPanel.</p>
+                                                            <p className="text-xs text-zinc-500 mt-1">Sila pastikan `node whatsapp-server.js` sedang berjalan.</p>
                                                         </div>
                                                     ) : (
                                                         <div className="text-center">

@@ -54,9 +54,9 @@ export default function Welcome({ auth }) {
                 <nav className={`fixed w-full z-50 transition-all duration-300 ${scrolled ? 'bg-white/90 backdrop-blur-md shadow-sm py-4' : 'bg-transparent py-6'}`}>
                     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center">
                         <div className="flex items-center gap-3">
-                            <img src="/images/logo_new.jpg" alt="Logo" className="h-10 w-10 sm:h-12 sm:w-12 rounded-full object-cover" />
+                            <img src="/images/logo.png" alt="Logo" className="h-10 w-10 sm:h-12 sm:w-12 rounded-full object-cover" />
                             <span className={`text-xl sm:text-2xl font-bold tracking-tight ${scrolled ? 'text-zinc-900' : 'text-white'}`}>
-                                TAEKWONDO <span className="text-blue-600">A&Z</span>
+                                TAEKWONDO <span className="text-blue-600">CLUB</span>
                             </span>
                         </div>
 
@@ -228,7 +228,7 @@ export default function Welcome({ auth }) {
                             </div>
                             <div>
                                 <h2 className="text-3xl sm:text-4xl font-bold text-zinc-900 mb-6">
-                                    Kenapa Pilih <span className="text-blue-600">Taekwondo A&Z?</span>
+                                    Kenapa Pilih <span className="text-blue-600">Taekwondo Club?</span>
                                 </h2>
                                 <div className="space-y-8">
                                     {[
@@ -289,8 +289,8 @@ export default function Welcome({ auth }) {
                         <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
                             <div className="col-span-1 md:col-span-2">
                                 <div className="flex items-center gap-2 mb-6">
-                                    <img src="/images/logo_new.jpg" alt="Logo" className="w-10 h-10 rounded-full" />
-                                    <span className="text-xl font-bold text-zinc-900">TAEKWONDO A&Z</span>
+                                    <img src="/images/logo.png" alt="Logo" className="w-10 h-10 rounded-full" />
+                                    <span className="text-xl font-bold text-zinc-900">TAEKWONDO CLUB</span>
                                 </div>
                                 <p className="text-zinc-500 max-w-sm mb-6">
                                     Melahirkan juara masa hadapan melalui disiplin, dedikasi dan latihan berkualiti tinggi.
@@ -334,7 +334,7 @@ export default function Welcome({ auth }) {
                         </div>
 
                         <div className="border-t border-zinc-100 pt-8 text-center text-zinc-400 text-sm">
-                            <p>&copy; {new Date().getFullYear()} Taekwondo A&Z. All rights reserved.</p>
+                            <p>&copy; {new Date().getFullYear()} Taekwondo Club. All rights reserved.</p>
                         </div>
                     </div>
                 </footer>

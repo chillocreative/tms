@@ -325,7 +325,7 @@ export default function AuthenticatedLayout({ header, children }) {
                         <Link href="/" className="flex items-center gap-3">
                             <ApplicationLogo className="h-12 w-12 rounded-full" />
                             <div>
-                                <h1 className="text-lg font-bold text-zinc-900">Taekwondo A&Z</h1>
+                                <h1 className="text-lg font-bold text-zinc-900">Taekwondo Club</h1>
                             </div>
                         </Link>
                     </div>

@@ -4,7 +4,7 @@
 
 namespace Composer\Autoload;
 
-class ComposerStaticInitc514d8f7b9fc5970bdd94287905ef584
+class ComposerStaticInitbd8ec05bca505d3fb4ba237fdd9d9886
 {
     public static $files = array (
         '6e3fae29631ef280660b3cdad06f25a8' => __DIR__ . '/..' . '/symfony/deprecation-contracts/function.php',
@@ -580,6 +580,13 @@ class ComposerStaticInitc514d8f7b9fc5970bdd94287905ef584
     );
 
     public static $classMap = array (
+        'App\\Console\\Commands\\BackfillRegistrationPayments' => __DIR__ . '/../..' . '/app/Console/Commands/BackfillRegistrationPayments.php',
+        'App\\Console\\Commands\\SendFeeReminders' => __DIR__ . '/../..' . '/app/Console/Commands/SendFeeReminders.php',
+        'App\\Http\\Controllers\\Admin\\PaymentController' => __DIR__ . '/../..' . '/app/Http/Controllers/Admin/PaymentController.php',
+        'App\\Http\\Controllers\\Admin\\UserController' => __DIR__ . '/../..' . '/app/Http/Controllers/Admin/UserController.php',
+        'App\\Http\\Controllers\\Admin\\WhatsappController' => __DIR__ . '/../..' . '/app/Http/Controllers/Admin/WhatsappController.php',
+        'App\\Http\\Controllers\\AnnualStatementController' => __DIR__ . '/../..' . '/app/Http/Controllers/AnnualStatementController.php',
+        'App\\Http\\Controllers\\AttendanceController' => __DIR__ . '/../..' . '/app/Http/Controllers/AttendanceController.php',
         'App\\Http\\Controllers\\Auth\\AuthenticatedSessionController' => __DIR__ . '/../..' . '/app/Http/Controllers/Auth/AuthenticatedSessionController.php',
         'App\\Http\\Controllers\\Auth\\ConfirmablePasswordController' => __DIR__ . '/../..' . '/app/Http/Controllers/Auth/ConfirmablePasswordController.php',
         'App\\Http\\Controllers\\Auth\\EmailVerificationNotificationController' => __DIR__ . '/../..' . '/app/Http/Controllers/Auth/EmailVerificationNotificationController.php',
@@ -589,15 +596,38 @@ class ComposerStaticInitc514d8f7b9fc5970bdd94287905ef584
         'App\\Http\\Controllers\\Auth\\PasswordResetLinkController' => __DIR__ . '/../..' . '/app/Http/Controllers/Auth/PasswordResetLinkController.php',
         'App\\Http\\Controllers\\Auth\\RegisteredUserController' => __DIR__ . '/../..' . '/app/Http/Controllers/Auth/RegisteredUserController.php',
         'App\\Http\\Controllers\\Auth\\VerifyEmailController' => __DIR__ . '/../..' . '/app/Http/Controllers/Auth/VerifyEmailController.php',
+        'App\\Http\\Controllers\\ChildController' => __DIR__ . '/../..' . '/app/Http/Controllers/ChildController.php',
+        'App\\Http\\Controllers\\Coach\\AttendanceController' => __DIR__ . '/../..' . '/app/Http/Controllers/Coach/AttendanceController.php',
+        'App\\Http\\Controllers\\Coach\\PaymentController' => __DIR__ . '/../..' . '/app/Http/Controllers/Coach/PaymentController.php',
+        'App\\Http\\Controllers\\Coach\\StudentController' => __DIR__ . '/../..' . '/app/Http/Controllers/Coach/StudentController.php',
         'App\\Http\\Controllers\\Controller' => __DIR__ . '/../..' . '/app/Http/Controllers/Controller.php',
+        'App\\Http\\Controllers\\DashboardController' => __DIR__ . '/../..' . '/app/Http/Controllers/DashboardController.php',
+        'App\\Http\\Controllers\\FeeController' => __DIR__ . '/../..' . '/app/Http/Controllers/FeeController.php',
+        'App\\Http\\Controllers\\FeeSettingController' => __DIR__ . '/../..' . '/app/Http/Controllers/FeeSettingController.php',
+        'App\\Http\\Controllers\\NotificationController' => __DIR__ . '/../..' . '/app/Http/Controllers/NotificationController.php',
+        'App\\Http\\Controllers\\PaymentSettingController' => __DIR__ . '/../..' . '/app/Http/Controllers/PaymentSettingController.php',
         'App\\Http\\Controllers\\ProfileController' => __DIR__ . '/../..' . '/app/Http/Controllers/ProfileController.php',
         'App\\Http\\Controllers\\StudentController' => __DIR__ . '/../..' . '/app/Http/Controllers/StudentController.php',
+        'App\\Http\\Controllers\\TrainingCenterController' => __DIR__ . '/../..' . '/app/Http/Controllers/TrainingCenterController.php',
+        'App\\Http\\Middleware\\CheckYearlyReset' => __DIR__ . '/../..' . '/app/Http/Middleware/CheckYearlyReset.php',
         'App\\Http\\Middleware\\HandleInertiaRequests' => __DIR__ . '/../..' . '/app/Http/Middleware/HandleInertiaRequests.php',
         'App\\Http\\Requests\\Auth\\LoginRequest' => __DIR__ . '/../..' . '/app/Http/Requests/Auth/LoginRequest.php',
         'App\\Http\\Requests\\ProfileUpdateRequest' => __DIR__ . '/../..' . '/app/Http/Requests/ProfileUpdateRequest.php',
+        'App\\Models\\Attendance' => __DIR__ . '/../..' . '/app/Models/Attendance.php',
+        'App\\Models\\Child' => __DIR__ . '/../..' . '/app/Models/Child.php',
+        'App\\Models\\FeeSetting' => __DIR__ . '/../..' . '/app/Models/FeeSetting.php',
+        'App\\Models\\MonthlyPayment' => __DIR__ . '/../..' . '/app/Models/MonthlyPayment.php',
+        'App\\Models\\Notification' => __DIR__ . '/../..' . '/app/Models/Notification.php',
+        'App\\Models\\PaymentSetting' => __DIR__ . '/../..' . '/app/Models/PaymentSetting.php',
         'App\\Models\\Student' => __DIR__ . '/../..' . '/app/Models/Student.php',
+        'App\\Models\\StudentPayment' => __DIR__ . '/../..' . '/app/Models/StudentPayment.php',
+        'App\\Models\\TrainingCenter' => __DIR__ . '/../..' . '/app/Models/TrainingCenter.php',
         'App\\Models\\User' => __DIR__ . '/../..' . '/app/Models/User.php',
+        'App\\Policies\\TrainingCenterPolicy' => __DIR__ . '/../..' . '/app/Policies/TrainingCenterPolicy.php',
         'App\\Providers\\AppServiceProvider' => __DIR__ . '/../..' . '/app/Providers/AppServiceProvider.php',
+        'App\\Services\\StudentService' => __DIR__ . '/../..' . '/app/Services/StudentService.php',
+        'App\\Services\\ToyyibPayService' => __DIR__ . '/../..' . '/app/Services/ToyyibPayService.php',
+        'App\\Services\\WhatsappService' => __DIR__ . '/../..' . '/app/Services/WhatsappService.php',
         'Attribute' => __DIR__ . '/..' . '/symfony/polyfill-php80/Resources/stubs/Attribute.php',
         'Barryvdh\\DomPDF\\Facade\\Pdf' => __DIR__ . '/..' . '/barryvdh/laravel-dompdf/src/Facade/Pdf.php',
         'Barryvdh\\DomPDF\\PDF' => __DIR__ . '/..' . '/barryvdh/laravel-dompdf/src/PDF.php',
@@ -721,8 +751,11 @@ class ComposerStaticInitc514d8f7b9fc5970bdd94287905ef584
         'Cron\\MonthField' => __DIR__ . '/..' . '/dragonmantank/cron-expression/src/Cron/MonthField.php',
         'Database\\Factories\\UserFactory' => __DIR__ . '/../..' . '/database/factories/UserFactory.php',
         'Database\\Seeders\\AdminUserSeeder' => __DIR__ . '/../..' . '/database/seeders/AdminUserSeeder.php',
+        'Database\\Seeders\\AssignStudentsToCentersSeeder' => __DIR__ . '/../..' . '/database/seeders/AssignStudentsToCentersSeeder.php',
         'Database\\Seeders\\DatabaseSeeder' => __DIR__ . '/../..' . '/database/seeders/DatabaseSeeder.php',
+        'Database\\Seeders\\EnsureStudentsInEveryCenterSeeder' => __DIR__ . '/../..' . '/database/seeders/EnsureStudentsInEveryCenterSeeder.php',
         'Database\\Seeders\\StudentSeeder' => __DIR__ . '/../..' . '/database/seeders/StudentSeeder.php',
+        'Database\\Seeders\\TrainingCenterSeeder' => __DIR__ . '/../..' . '/database/seeders/TrainingCenterSeeder.php',
         'DateError' => __DIR__ . '/..' . '/symfony/polyfill-php83/Resources/stubs/DateError.php',
         'DateException' => __DIR__ . '/..' . '/symfony/polyfill-php83/Resources/stubs/DateException.php',
         'DateInvalidOperationException' => __DIR__ . '/..' . '/symfony/polyfill-php83/Resources/stubs/DateInvalidOperationException.php',
@@ -7152,9 +7185,9 @@ class ComposerStaticInitc514d8f7b9fc5970bdd94287905ef584
     public static function getInitializer(ClassLoader $loader)
     {
         return \Closure::bind(function () use ($loader) {
-            $loader->prefixLengthsPsr4 = ComposerStaticInitc514d8f7b9fc5970bdd94287905ef584::$prefixLengthsPsr4;
-            $loader->prefixDirsPsr4 = ComposerStaticInitc514d8f7b9fc5970bdd94287905ef584::$prefixDirsPsr4;
-            $loader->classMap = ComposerStaticInitc514d8f7b9fc5970bdd94287905ef584::$classMap;
+            $loader->prefixLengthsPsr4 = ComposerStaticInitbd8ec05bca505d3fb4ba237fdd9d9886::$prefixLengthsPsr4;
+            $loader->prefixDirsPsr4 = ComposerStaticInitbd8ec05bca505d3fb4ba237fdd9d9886::$prefixDirsPsr4;
+            $loader->classMap = ComposerStaticInitbd8ec05bca505d3fb4ba237fdd9d9886::$classMap;
 
         }, null, ClassLoader::class);
     }
